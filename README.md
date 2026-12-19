@@ -2,6 +2,9 @@
 
 Turns a pile of resumes into a ranked, explainable shortlist, then helps the recruiter source more candidates and publish the job.
 
+##Live app link
+https://talentlens-v6pci48kak3nr4prrj5gls.streamlit.app/
+
 ## Features
 - **Sidebar workflow:** Overview, Role setup, Screen, Shortlist, Compare & reach out, Source, Publish.
 - **Editable rubric:** paste a JD and get must-haves and knockout (eligibility) criteria. The recruiter approves them.
