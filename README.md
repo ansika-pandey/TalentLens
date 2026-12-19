@@ -2,7 +2,7 @@
 
 Turns a pile of resumes into a ranked, explainable shortlist, then helps the recruiter source more candidates and publish the job.
 
-##Live app link
+## Live app link
 https://talentlens-v6pci48kak3nr4prrj5gls.streamlit.app/
 
 ## Features
